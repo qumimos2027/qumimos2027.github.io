@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://qumimos2027.github.io/sitemap.xml
